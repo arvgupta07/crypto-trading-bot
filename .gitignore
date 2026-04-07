@@ -1,0 +1,52 @@
+# ── Python ──────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+*.spec
+
+# ── Virtual environments ─────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ── Secrets & config ─────────────────────────────────
+.env
+.env.*
+!.env.example          # keep the example template
+
+# ── Bot runtime data (do NOT commit) ─────────────────
+state/
+logs/
+*.jsonl
+
+# ── Dashboard build output ────────────────────────────
+dashboard/node_modules/
+dashboard/dist/
+dashboard/.vite/
+
+# ── OS / Editor ──────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# ── Temp / test artifacts ─────────────────────────────
+temp_puppeteer/
+perf_test.py
+test_scores.py
